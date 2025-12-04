@@ -1,0 +1,11 @@
+{
+  "extractionDate": "2025-11-28T22:08:26.498851",
+  "totalCVEs": 0,
+  "sources": "MITRE CVE.org",
+  "cves": [],
+  "stats": {
+    "withCVSS": 0,
+    "withAdvisories": 0,
+    "totalReferences": 0
+  }
+}
