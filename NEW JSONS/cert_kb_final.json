@@ -1,0 +1,128 @@
+{
+  "extractionDate": "2025-11-28T23:07:55.749949",
+  "totalFound": 5,
+  "successful": 5,
+  "source": "CERT KB",
+  "vulnerabilities": [
+    {
+      "vuId": "VU#553375",
+      "detailUrl": "https://kb.cert.org/vuls/id/553375",
+      "title": "VU#553375 - Unprotected temporary directories in Wolfram Cloud version 14.2 may result in privilege escalation",
+      "description": " VU#553375 - Unprotected temporary directories in Wolfram Cloud version 14.2 may result in privilege escalation search menu icon-carat-right cmu-wordmark � Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Carnegie Mellon University Please be aware that VINCE will be down for maintenance from 12 noon EST until 4 PM EST on November 19, 2025. Software Engineering Institute CERT Coordination Center Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Home Notes Curren",
+      "published": "",
+      "cvss": null,
+      "severity": "LOW",
+      "vendors": [],
+      "references": [
+        {
+          "text": "\nCarnegie Mellon University \n",
+          "url": "https://www.cmu.edu/"
+        },
+        {
+          "text": "Carnegie Mellon University ",
+          "url": "https://www.cmu.edu"
+        },
+        {
+          "text": "Software Engineering Institute",
+          "url": "https://www.sei.cmu.edu/"
+        }
+      ]
+    },
+    {
+      "vuId": "VU#649739",
+      "detailUrl": "https://kb.cert.org/vuls/id/649739",
+      "title": "VU#649739 - Lack of Sufficient Guardrails Lead to Excessive Agency (LLM08) in Some LLM Applications",
+      "description": " VU#649739 - Lack of Sufficient Guardrails Lead to Excessive Agency (LLM08) in Some LLM Applications search menu icon-carat-right cmu-wordmark � Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Carnegie Mellon University Software Engineering Institute CERT Coordination Center Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Home Notes Current: VU#649739 Lack of Sufficient Guardrails Lead to Excessive Agency (LLM08) in Some LLM Applications Vulnerability Note V",
+      "published": "",
+      "cvss": null,
+      "severity": "HIGH",
+      "vendors": [],
+      "references": [
+        {
+          "text": "\nCarnegie Mellon University \n",
+          "url": "https://www.cmu.edu/"
+        },
+        {
+          "text": "Carnegie Mellon University ",
+          "url": "https://www.cmu.edu"
+        },
+        {
+          "text": "Software Engineering Institute",
+          "url": "https://www.sei.cmu.edu/"
+        }
+      ]
+    },
+    {
+      "vuId": "VU#761751",
+      "detailUrl": "https://kb.cert.org/vuls/id/761751",
+      "title": "VU#761751 - Fluent Bit contains five vulnerabilities, including stack buffer overflow, authentication bypass, and path traversa",
+      "description": " VU#761751 - Fluent Bit contains five vulnerabilities, including stack buffer overflow, authentication bypass, and path traversa search menu icon-carat-right cmu-wordmark � Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Carnegie Mellon University Software Engineering Institute CERT Coordination Center Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Home Notes Current: VU#761751 Fluent Bit contains five vulnerabilities, including stack buffer overflow, authe",
+      "published": "",
+      "cvss": null,
+      "severity": "CRITICAL",
+      "vendors": [],
+      "references": [
+        {
+          "text": "\nCarnegie Mellon University \n",
+          "url": "https://www.cmu.edu/"
+        },
+        {
+          "text": "Carnegie Mellon University ",
+          "url": "https://www.cmu.edu"
+        },
+        {
+          "text": "Software Engineering Institute",
+          "url": "https://www.sei.cmu.edu/"
+        }
+      ]
+    },
+    {
+      "vuId": "VU#268029",
+      "detailUrl": "https://kb.cert.org/vuls/id/268029",
+      "title": "VU#268029 - Tenda N300 Wi-Fi 4G LTE Router 4G03 Pro impacted by vulnerabilities",
+      "description": " VU#268029 - Tenda N300 Wi-Fi 4G LTE Router 4G03 Pro impacted by vulnerabilities search menu icon-carat-right cmu-wordmark � Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Carnegie Mellon University Software Engineering Institute CERT Coordination Center Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Home Notes Current: VU#268029 Tenda N300 Wi-Fi 4G LTE Router 4G03 Pro impacted by vulnerabilities Vulnerability Note VU#268029 Original Release Date: 2025-11-",
+      "published": "",
+      "cvss": null,
+      "severity": "LOW",
+      "vendors": [],
+      "references": [
+        {
+          "text": "\nCarnegie Mellon University \n",
+          "url": "https://www.cmu.edu/"
+        },
+        {
+          "text": "Carnegie Mellon University ",
+          "url": "https://www.cmu.edu"
+        },
+        {
+          "text": "Software Engineering Institute",
+          "url": "https://www.sei.cmu.edu/"
+        }
+      ]
+    },
+    {
+      "vuId": "VU#521113",
+      "detailUrl": "https://kb.cert.org/vuls/id/521113",
+      "title": "VU#521113 - Forge JavaScript library impacted by a vulnerability in signature verification.",
+      "description": " VU#521113 - Forge JavaScript library impacted by a vulnerability in signature verification. search menu icon-carat-right cmu-wordmark � Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Carnegie Mellon University Software Engineering Institute CERT Coordination Center Home Notes Search Report a Vulnerability Disclosure Guidance VINCE Home Notes Current: VU#521113 Forge JavaScript library impacted by a vulnerability in signature verification. Vulnerability Note VU#521113 Origina",
+      "published": "",
+      "cvss": null,
+      "severity": "LOW",
+      "vendors": [],
+      "references": [
+        {
+          "text": "\nCarnegie Mellon University \n",
+          "url": "https://www.cmu.edu/"
+        },
+        {
+          "text": "Carnegie Mellon University ",
+          "url": "https://www.cmu.edu"
+        },
+        {
+          "text": "Software Engineering Institute",
+          "url": "https://www.sei.cmu.edu/"
+        }
+      ]
+    }
+  ]
+}

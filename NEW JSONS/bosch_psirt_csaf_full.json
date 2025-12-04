@@ -1,0 +1,2466 @@
+{
+  "extractionDate": "2025-11-28T19:01:32.842697Z",
+  "source": "Bosch PSIRT security-advisories (HTML + CSAF JSON)",
+  "totalAdvisories": 114,
+  "advisories": [
+    {
+      "advisoryId": "BOSCH-SA-688644-BT",
+      "title": "TitleMultiple vulnerabilities in MAP intrusion panel",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-688644-bt.html",
+      "publicationDate": "Publication Date2025-11-19",
+      "lastUpdate": "Last Update2025-11-19",
+      "pageTitle": "Multiple vulnerabilities in MAP intrusion panel",
+      "cveIds": [
+        "CVE-2021-3449",
+        "CVE-2023-48795"
+      ],
+      "cvssBaseScores": [
+        "5.9"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-873110-BT",
+      "title": "TitleWeak Diffie-Hellman in TLS protocol",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-873110-bt.html",
+      "publicationDate": "Publication Date2025-11-19",
+      "lastUpdate": "Last Update2025-11-19",
+      "pageTitle": "Weak Diffie-Hellman in TLS protocol",
+      "cveIds": [
+        "CVE-2025-4995"
+      ],
+      "cvssBaseScores": [
+        "7.4"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-085467-BT",
+      "title": "TitleOpenSSH DoS due to signal handler race condition",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-085467-bt.html",
+      "publicationDate": "Publication Date2025-11-19",
+      "lastUpdate": "Last Update2025-11-19",
+      "pageTitle": "OpenSSH DoS due to signal handler race condition",
+      "cveIds": [
+        "CVE-2006-5051"
+      ],
+      "cvssBaseScores": [
+        "8.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-359440-BT",
+      "title": "TitleDeprecated SSH cryptographic settings",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-359440-bt.html",
+      "publicationDate": "Publication Date2025-11-19",
+      "lastUpdate": "Last Update2025-11-19",
+      "pageTitle": "Deprecated SSH cryptographic settings",
+      "cveIds": [
+        "CVE-2025-60034"
+      ],
+      "cvssBaseScores": [
+        "7.4"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-129652",
+      "title": "TitleVulnerabilities in ctrlX OS - Setup",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-129652.html",
+      "publicationDate": "Publication Date2025-08-14",
+      "lastUpdate": "Last Update2025-08-14",
+      "pageTitle": "Vulnerabilities in ctrlX OS - Setup",
+      "cveIds": [
+        "CVE-2025-48860",
+        "CVE-2025-48861",
+        "CVE-2025-48862"
+      ],
+      "cvssBaseScores": [
+        "8.0",
+        "5.3",
+        "7.1"
+      ],
+      "csafFilename": "BOSCH-SA-129652.json",
+      "csaf": null,
+      "csafError": "csaf fetch failed: 404 Client Error: Not Found for url: https://psirt.bosch.com/security-advisories/BOSCH-SA-129652.json"
+    },
+    {
+      "advisoryId": "BOSCH-SA-757244",
+      "title": "TitleDenial of Service on Rexroth Fieldbus Couplers",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-757244.html",
+      "publicationDate": "Publication Date2025-08-14",
+      "lastUpdate": "Last Update2025-08-14",
+      "pageTitle": "Denial of Service on Rexroth Fieldbus Couplers",
+      "cveIds": [
+        "CVE-2025-2813"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": "BOSCH-SA-757244.json",
+      "csaf": null,
+      "csafError": "csaf fetch failed: 404 Client Error: Not Found for url: https://psirt.bosch.com/security-advisories/BOSCH-SA-757244.json"
+    },
+    {
+      "advisoryId": "BOSCH-SA-992447-BT",
+      "title": "TitleRemote Code Execution in Telex RDC Server and RTS VLink Virtual Matrix",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-992447-bt.html",
+      "publicationDate": "Publication Date2025-06-10",
+      "lastUpdate": "Last Update2025-06-10",
+      "pageTitle": "Remote Code Execution in Telex RDC Server and RTS VLink Virtual Matrix",
+      "cveIds": [
+        "CVE-2025-29902"
+      ],
+      "cvssBaseScores": [
+        "10.0"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-640452",
+      "title": "TitleMultiple ctrlX OS vulnerabilities",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-640452.html",
+      "publicationDate": "Publication Date2025-04-25",
+      "lastUpdate": "Last Update2025-04-25",
+      "pageTitle": "Multiple ctrlX OS vulnerabilities",
+      "cveIds": [
+        "CVE-2025-24338",
+        "CVE-2025-24339",
+        "CVE-2025-24340",
+        "CVE-2025-24341",
+        "CVE-2025-24342",
+        "CVE-2025-24343",
+        "CVE-2025-24344",
+        "CVE-2025-24345",
+        "CVE-2025-24346",
+        "CVE-2025-24347",
+        "CVE-2025-24348",
+        "CVE-2025-24349",
+        "CVE-2025-24350",
+        "CVE-2025-24351",
+        "CVE-2025-27352",
+        "CVE-2025-27532"
+      ],
+      "cvssBaseScores": [
+        "7.1",
+        "5.0",
+        "6.5",
+        "5.3",
+        "5.4",
+        "6.3",
+        "7.5",
+        "8.8"
+      ],
+      "csafFilename": "BOSCH-SA-640452.json",
+      "csaf": null,
+      "csafError": "csaf fetch failed: 404 Client Error: Not Found for url: https://psirt.bosch.com/security-advisories/BOSCH-SA-640452.json"
+    },
+    {
+      "advisoryId": "BOSCH-SA-904062-BT",
+      "title": "TitleUnquoted Service Path Enumeration on SMCWatchDog Agent",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-904062-bt.html",
+      "publicationDate": "Publication Date2025-01-15",
+      "lastUpdate": "Last Update2025-01-15",
+      "pageTitle": "Unquoted Service Path Enumeration on SMCWatchDog Agent",
+      "cveIds": [],
+      "cvssBaseScores": [
+        "7.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-315415",
+      "title": "TitleDoS vulnerability on IndraDrive",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-315415.html",
+      "publicationDate": "Publication Date2024-10-31",
+      "lastUpdate": "Last Update2024-10-31",
+      "pageTitle": "DoS vulnerability on IndraDrive",
+      "cveIds": [
+        "CVE-2024-48989"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-162032-BT",
+      "title": "TitleUnrestricted resource consumption in BVMS",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-162032-bt.html",
+      "publicationDate": "Publication Date2024-10-16",
+      "lastUpdate": "Last Update2024-10-16",
+      "pageTitle": "Unrestricted resource consumption in BVMS",
+      "cveIds": [
+        "CVE-2024-33618"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-200802",
+      "title": "TitleMultiple vulnerabilites in libexpat affecting PRC7000",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-200802.html",
+      "publicationDate": "Publication Date2024-10-02",
+      "lastUpdate": "Last Update2024-10-02",
+      "pageTitle": "Multiple vulnerabilites in libexpat affecting PRC7000",
+      "cveIds": [
+        "CVE-2024-45490",
+        "CVE-2024-45491",
+        "CVE-2024-45492"
+      ],
+      "cvssBaseScores": [
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-981803-BT",
+      "title": "TitleSensitive information disclosure in Bosch Configuration Manager",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-981803-bt.html",
+      "publicationDate": "Publication Date2024-10-01",
+      "lastUpdate": "Last Update2024-10-01",
+      "pageTitle": "Sensitive information disclosure in Bosch Configuration Manager",
+      "cveIds": [
+        "CVE-2024-98763"
+      ],
+      "cvssBaseScores": [
+        "8.4"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-659648-BT",
+      "title": "TitleUnauthenticated information leak in Bosch IP cameras",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-659648-bt.html",
+      "publicationDate": "Publication Date2024-08-21",
+      "lastUpdate": "Last Update2024-08-21",
+      "pageTitle": "Unauthenticated information leak in Bosch IP cameras",
+      "cveIds": [
+        "CVE-2022-98765"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-587194-BT",
+      "title": "TitleMultiple Curl vulnerabilities in the Git for Windows component of Bosch DIVAR IP all-in-one Devices",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-587194-bt.html",
+      "publicationDate": "Publication Date2024-08-07",
+      "lastUpdate": "Last Update2024-08-07",
+      "pageTitle": "Multiple Curl vulnerabilities in the Git for Windows component of Bosch DIVAR IP all-in-one Devices",
+      "cveIds": [
+        "CVE-2023-46218",
+        "CVE-2023-46219",
+        "CVE-2024-2004",
+        "CVE-2024-2398"
+      ],
+      "cvssBaseScores": [
+        "6.5",
+        "5.3",
+        "3.5",
+        "8.6"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-258444",
+      "title": "Title\"regreSSHion\" OpenSSH vulnerability in PRC7000",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-258444.html",
+      "publicationDate": "Publication Date2024-07-19",
+      "lastUpdate": "Last Update2024-07-19",
+      "pageTitle": "\"regreSSHion\" OpenSSH vulnerability in PRC7000",
+      "cveIds": [
+        "CVE-2006-5051",
+        "CVE-2024-6387"
+      ],
+      "cvssBaseScores": [
+        "8.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-466062",
+      "title": "TitleTI Bluetooth stack can fail to generate a resolvable Random Private Address (RPA) leading to DoS for already bonded peer devices",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-466062.html",
+      "publicationDate": "Publication Date2024-05-28",
+      "lastUpdate": "Last Update2024-05-31",
+      "pageTitle": "TI Bluetooth stack can fail to generate a resolvable Random Private Address (RPA) leading to DoS for already bonded peer devices",
+      "cveIds": [
+        "CVE-2023-52709"
+      ],
+      "cvssBaseScores": [
+        "6.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-106054-BT",
+      "title": "TitleRemote code execution vulnerability has been found over an insecure connection in the Praesensa Logging Application, Praesideo Logging Application and Praesideo PC Call Station",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-106054-bt.html",
+      "publicationDate": "Publication Date2024-05-15",
+      "lastUpdate": "Last Update2024-05-15",
+      "pageTitle": "Remote code execution vulnerability has been found over an insecure connection in the Praesensa Logging Application, Praesideo Logging Application and Praesideo PC Call Station",
+      "cveIds": [
+        "CVE-2024-25104",
+        "CVE-2024-25105"
+      ],
+      "cvssBaseScores": [
+        "9.8",
+        "8.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-152190-BT",
+      "title": "TitleCommand Injection in Bosch Network Synchronizer",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-152190-bt.html",
+      "publicationDate": "Publication Date2024-03-20",
+      "lastUpdate": "Last Update2024-04-24",
+      "pageTitle": "Command Injection in Bosch Network Synchronizer",
+      "cveIds": [
+        "CVE-2024-25002"
+      ],
+      "cvssBaseScores": [
+        "8.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-099637-BT",
+      "title": "TitleRPS and RPS-LITE operator and communication process vulnerabilities.",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-099637-bt.html",
+      "publicationDate": "Publication Date2024-03-13",
+      "lastUpdate": "Last Update2024-03-13",
+      "pageTitle": "RPS and RPS-LITE operator and communication process vulnerabilities.",
+      "cveIds": [
+        "CVE-2023-49263",
+        "CVE-2023-49264",
+        "CVE-2023-49265",
+        "CVE-2023-49266",
+        "CVE-2023-49267"
+      ],
+      "cvssBaseScores": [
+        "7.3",
+        "6.8",
+        "5.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-246962-BT",
+      "title": "TitleBVMS affected by Autodesk Design Review Multiple Vulnerabilities",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-246962-bt.html",
+      "publicationDate": "Publication Date2024-03-13",
+      "lastUpdate": "Last Update2024-03-13",
+      "pageTitle": "BVMS affected by Autodesk Design Review Multiple Vulnerabilities",
+      "cveIds": [
+        "CVE-2021-27033",
+        "CVE-2021-27034",
+        "CVE-2021-27035",
+        "CVE-2021-27036",
+        "CVE-2021-27037",
+        "CVE-2021-27038",
+        "CVE-2021-27039"
+      ],
+      "cvssBaseScores": [
+        "7.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-090577-BT",
+      "title": "TitleMultiple OpenSSL vulnerabilities in BVMS",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-090577-bt.html",
+      "publicationDate": "Publication Date2024-03-06",
+      "lastUpdate": "Last Update2024-03-06",
+      "pageTitle": "Multiple OpenSSL vulnerabilities in BVMS",
+      "cveIds": [
+        "CVE-2016-0701",
+        "CVE-2020-1971",
+        "CVE-2021-23840",
+        "CVE-2021-23841",
+        "CVE-2021-3449",
+        "CVE-2021-3711",
+        "CVE-2021-3712",
+        "CVE-2021-4160",
+        "CVE-2022-0778",
+        "CVE-2022-1292",
+        "CVE-2022-2068",
+        "CVE-2022-2097",
+        "CVE-2022-4304",
+        "CVE-2022-4450",
+        "CVE-2023-0215",
+        "CVE-2023-0286",
+        "CVE-2023-0464",
+        "CVE-2023-0465",
+        "CVE-2023-0466",
+        "CVE-2023-2650",
+        "CVE-2023-3446",
+        "CVE-2023-3817",
+        "CVE-2023-4807"
+      ],
+      "cvssBaseScores": [
+        "5.9",
+        "7.5",
+        "9.8",
+        "7.4",
+        "5.3",
+        "6.5",
+        "7.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-637386-BT",
+      "title": "TitleGit for Windows Multiple Security Vulnerabilities in Bosch DIVAR IP all-in-one Devices",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-637386-bt.html",
+      "publicationDate": "Publication Date2024-03-06",
+      "lastUpdate": "Last Update2024-03-06",
+      "pageTitle": "Git for Windows Multiple Security Vulnerabilities in Bosch DIVAR IP all-in-one Devices",
+      "cveIds": [
+        "CVE-2021-21300",
+        "CVE-2021-40330",
+        "CVE-2022-23521",
+        "CVE-2022-24765",
+        "CVE-2022-24767",
+        "CVE-2022-24975",
+        "CVE-2022-39253",
+        "CVE-2022-39260",
+        "CVE-2022-41903",
+        "CVE-2022-41953",
+        "CVE-2023-22490",
+        "CVE-2023-22743",
+        "CVE-2023-23618",
+        "CVE-2023-23946",
+        "CVE-2023-25652",
+        "CVE-2023-25815",
+        "CVE-2023-29007",
+        "CVE-2023-29011",
+        "CVE-2023-29012"
+      ],
+      "cvssBaseScores": [
+        "8.0",
+        "7.5",
+        "9.8",
+        "6.0",
+        "7.8",
+        "5.5",
+        "8.5",
+        "8.6",
+        "7.2",
+        "6.2",
+        "3.3",
+        "7.0"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-473852",
+      "title": "TitleOpen Port 8899 in BCC Thermostat Product",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-473852.html",
+      "publicationDate": "Publication Date2024-01-09",
+      "lastUpdate": "Last Update2024-01-09",
+      "pageTitle": "Open Port 8899 in BCC Thermostat Product",
+      "cveIds": [
+        "CVE-2023-49722"
+      ],
+      "cvssBaseScores": [
+        "8.3"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-711465",
+      "title": "TitleMultiple vulnerabilities in Nexo cordless nutrunner",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-711465.html",
+      "publicationDate": "Publication Date2024-01-08",
+      "lastUpdate": "Last Update2024-01-29",
+      "pageTitle": "Multiple vulnerabilities in Nexo cordless nutrunner",
+      "cveIds": [
+        "CVE-2023-48242",
+        "CVE-2023-48243",
+        "CVE-2023-48244",
+        "CVE-2023-48245",
+        "CVE-2023-48246",
+        "CVE-2023-48247",
+        "CVE-2023-48248",
+        "CVE-2023-48249",
+        "CVE-2023-48250",
+        "CVE-2023-48251",
+        "CVE-2023-48252",
+        "CVE-2023-48253",
+        "CVE-2023-48254",
+        "CVE-2023-48255",
+        "CVE-2023-48256",
+        "CVE-2023-48257",
+        "CVE-2023-48258",
+        "CVE-2023-48259",
+        "CVE-2023-48260",
+        "CVE-2023-48261",
+        "CVE-2023-48262",
+        "CVE-2023-48263",
+        "CVE-2023-48264",
+        "CVE-2023-48265",
+        "CVE-2023-48266"
+      ],
+      "cvssBaseScores": [
+        "6.5",
+        "8.1",
+        "5.3",
+        "5.5",
+        "8.8",
+        "6.3",
+        "7.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-638184-BT",
+      "title": "TitleCommand injection vulnerability in Bosch IP Cameras",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-638184-bt.html",
+      "publicationDate": "Publication Date2023-12-13",
+      "lastUpdate": "Last Update2023-12-13",
+      "pageTitle": "Command injection vulnerability in Bosch IP Cameras",
+      "cveIds": [
+        "CVE-2023-39509"
+      ],
+      "cvssBaseScores": [
+        "7.2"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-092656-BT",
+      "title": "TitleDenial of Service vulnerability in Bosch BT software products",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-092656-bt.html",
+      "publicationDate": "Publication Date2023-12-13",
+      "lastUpdate": "Last Update2023-12-13",
+      "pageTitle": "Denial of Service vulnerability in Bosch BT software products",
+      "cveIds": [
+        "CVE-2023-32230",
+        "CVE-2023-35867"
+      ],
+      "cvssBaseScores": [
+        "7.5",
+        "5.9"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-164691",
+      "title": "TitleVulnerability in SICK Flexi Soft Gateway",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-164691.html",
+      "publicationDate": "Publication Date2023-10-24",
+      "lastUpdate": "Last Update2023-10-24",
+      "pageTitle": "Vulnerability in SICK Flexi Soft Gateway",
+      "cveIds": [
+        "CVE-2023-5246"
+      ],
+      "cvssBaseScores": [
+        "8.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-175607",
+      "title": "TitleMultiple vulnerabilities on ctrlX HMI / WR21",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-175607.html",
+      "publicationDate": "Publication Date2023-10-20",
+      "lastUpdate": "Last Update2023-11-21",
+      "pageTitle": "Multiple vulnerabilities on ctrlX HMI / WR21",
+      "cveIds": [
+        "CVE-2023-41255",
+        "CVE-2023-41372",
+        "CVE-2023-41960",
+        "CVE-2023-43488",
+        "CVE-2023-45220",
+        "CVE-2023-45321",
+        "CVE-2023-45844",
+        "CVE-2023-45851",
+        "CVE-2023-46102"
+      ],
+      "cvssBaseScores": [
+        "8.8",
+        "7.8",
+        "7.1",
+        "7.9",
+        "8.3",
+        "7.3"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-893251-BT",
+      "title": "TitleRemote Code Execution in RTS VLink Virtual Matrix",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-893251-bt.html",
+      "publicationDate": "Publication Date2023-08-30",
+      "lastUpdate": "Last Update2023-08-30",
+      "pageTitle": "Remote Code Execution in RTS VLink Virtual Matrix",
+      "cveIds": [
+        "CVE-2023-34999"
+      ],
+      "cvssBaseScores": [
+        "8.4"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-247054-BT",
+      "title": "TitleMultiple Vulnerabilities PRA-ES8P2S Ethernet-Switch",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-247054-bt.html",
+      "publicationDate": "Publication Date2023-07-26",
+      "lastUpdate": "Last Update2023-07-26",
+      "pageTitle": "Multiple Vulnerabilities PRA-ES8P2S Ethernet-Switch",
+      "cveIds": [
+        "CVE-2007-2451",
+        "CVE-2007-2453",
+        "CVE-2008-1294",
+        "CVE-2008-1669",
+        "CVE-2008-4609",
+        "CVE-2011-1170",
+        "CVE-2011-1171",
+        "CVE-2011-1172",
+        "CVE-2016-0701",
+        "CVE-2018-25032",
+        "CVE-2020-1971",
+        "CVE-2021-23840",
+        "CVE-2021-23841",
+        "CVE-2021-25217",
+        "CVE-2021-3449",
+        "CVE-2021-3450",
+        "CVE-2021-3712",
+        "CVE-2021-4160",
+        "CVE-2021-41617",
+        "CVE-2022-0778",
+        "CVE-2022-2928",
+        "CVE-2022-2929",
+        "CVE-2022-37434",
+        "CVE-2022-4304",
+        "CVE-2022-4450",
+        "CVE-2023-0215",
+        "CVE-2023-0286",
+        "CVE-2023-0464",
+        "CVE-2023-0465",
+        "CVE-2023-0466",
+        "CVE-2023-2650"
+      ],
+      "cvssBaseScores": [
+        "7.5",
+        "7.4",
+        "7.0",
+        "6.5",
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-894143",
+      "title": "TitleVulnerability in the interface module SLC-0-GPNT00300",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-894143.html",
+      "publicationDate": "Publication Date2023-07-04",
+      "lastUpdate": "Last Update2023-07-04",
+      "pageTitle": "Vulnerability in the interface module SLC-0-GPNT00300",
+      "cveIds": [
+        "CVE-2023-23444"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-833074",
+      "title": "TitleSecurity Advisory for the FL MGUARD family of devices",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-833074.html",
+      "publicationDate": "Publication Date2023-07-04",
+      "lastUpdate": "Last Update2023-07-04",
+      "pageTitle": "Security Advisory for the FL MGUARD family of devices",
+      "cveIds": [
+        "CVE-2022-4304",
+        "CVE-2023-2673"
+      ],
+      "cvssBaseScores": [
+        "5.9",
+        "5.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-988400-BT",
+      "title": "TitleUpdate in Cybersecurity Guidebook of BIS on Permission Settings for Network Share",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-988400-bt.html",
+      "publicationDate": "Publication Date2023-06-28",
+      "lastUpdate": "Last Update2023-06-28",
+      "pageTitle": "Update in Cybersecurity Guidebook of BIS on Permission Settings for Network Share",
+      "cveIds": [
+        "CVE-2023-29241"
+      ],
+      "cvssBaseScores": [
+        "8.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-839739-BT",
+      "title": "TitleInformation Disclosure Vulnerability in Bosch IP cameras",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-839739-bt.html",
+      "publicationDate": "Publication Date2023-06-28",
+      "lastUpdate": "Last Update2023-12-13",
+      "pageTitle": "Information Disclosure Vulnerability in Bosch IP cameras",
+      "cveIds": [
+        "CVE-2022-41677"
+      ],
+      "cvssBaseScores": [
+        "5.3"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-435698-BT",
+      "title": "TitlePossible damage of secure element in Bosch IP cameras",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-435698-bt.html",
+      "publicationDate": "Publication Date2023-05-31",
+      "lastUpdate": "Last Update2023-05-31",
+      "pageTitle": "Possible damage of secure element in Bosch IP cameras",
+      "cveIds": [
+        "CVE-2023-32229"
+      ],
+      "cvssBaseScores": [
+        "4.9"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-110112-BT",
+      "title": "Title.NET Remote Code Execution Vulnerability in BVMS, BIS and AMS",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-110112-bt.html",
+      "publicationDate": "Publication Date2023-05-24",
+      "lastUpdate": "Last Update2023-05-24",
+      "pageTitle": ".NET Remote Code Execution Vulnerability in BVMS, BIS and AMS",
+      "cveIds": [
+        "CVE-2021-24112",
+        "CVE-2021-26701"
+      ],
+      "cvssBaseScores": [
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-391095-BT",
+      "title": "TitleVulnerability in Wiegand card data interpretation",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-391095-bt.html",
+      "publicationDate": "Publication Date2023-05-24",
+      "lastUpdate": "Last Update2023-05-24",
+      "pageTitle": "Vulnerability in Wiegand card data interpretation",
+      "cveIds": [
+        "CVE-2023-32228"
+      ],
+      "cvssBaseScores": [
+        "4.6"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-025794-BT",
+      "title": "TitleUnrestricted SSH port forwarding in BVMS",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-025794-bt.html",
+      "publicationDate": "Publication Date2023-05-24",
+      "lastUpdate": "Last Update2023-05-24",
+      "pageTitle": "Unrestricted SSH port forwarding in BVMS",
+      "cveIds": [
+        "CVE-2023-28175"
+      ],
+      "cvssBaseScores": [
+        "7.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-387640",
+      "title": "TitleUse of Telnet in the interface module SLC-0-GPNT00300",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-387640.html",
+      "publicationDate": "Publication Date2023-04-28",
+      "lastUpdate": "Last Update2023-04-28",
+      "pageTitle": "Use of Telnet in the interface module SLC-0-GPNT00300",
+      "cveIds": [
+        "CVE-2023-23451"
+      ],
+      "cvssBaseScores": [
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-341298-BT",
+      "title": "TitleInsecure authentication in B420 legacy communication module",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-341298-bt.html",
+      "publicationDate": "Publication Date2023-04-26",
+      "lastUpdate": "Last Update2023-04-26",
+      "pageTitle": "Insecure authentication in B420 legacy communication module",
+      "cveIds": [
+        "CVE-2022-47648"
+      ],
+      "cvssBaseScores": [
+        "7.6"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-931197",
+      "title": "TitleVulnerability in routers FL MGUARD and TC MGUARD",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-931197.html",
+      "publicationDate": "Publication Date2023-03-03",
+      "lastUpdate": "Last Update2023-03-03",
+      "pageTitle": "Vulnerability in routers FL MGUARD and TC MGUARD",
+      "cveIds": [
+        "CVE-2022-3480"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-247053-BT",
+      "title": "TitleMultiple Vulnerabilities PRA-ES8P2S Ethernet-Switch",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-247053-bt.html",
+      "publicationDate": "PublicationDate2022-11-23",
+      "lastUpdate": "Last Update2023-06-28",
+      "pageTitle": "Multiple Vulnerabilities PRA-ES8P2S Ethernet-Switch",
+      "cveIds": [
+        "CVE-2007-1592",
+        "CVE-2007-2453",
+        "CVE-2008-1294",
+        "CVE-2008-1669",
+        "CVE-2008-4609",
+        "CVE-2009-4496",
+        "CVE-2010-5298",
+        "CVE-2011-1170",
+        "CVE-2011-1171",
+        "CVE-2011-1172",
+        "CVE-2012-2110",
+        "CVE-2012-2141",
+        "CVE-2012-2333",
+        "CVE-2012-2663",
+        "CVE-2012-6638",
+        "CVE-2013-4353",
+        "CVE-2013-6449",
+        "CVE-2013-6450",
+        "CVE-2014-0195",
+        "CVE-2014-0198",
+        "CVE-2014-0221",
+        "CVE-2014-2284",
+        "CVE-2014-3470",
+        "CVE-2014-3505",
+        "CVE-2014-3506",
+        "CVE-2014-3507",
+        "CVE-2014-3508",
+        "CVE-2014-3509",
+        "CVE-2014-3510",
+        "CVE-2014-3511",
+        "CVE-2014-3512",
+        "CVE-2014-3513",
+        "CVE-2014-3565",
+        "CVE-2014-3566",
+        "CVE-2014-3567",
+        "CVE-2014-3568",
+        "CVE-2014-5139",
+        "CVE-2014-8176",
+        "CVE-2015-1788",
+        "CVE-2015-1789",
+        "CVE-2015-1790",
+        "CVE-2015-1791",
+        "CVE-2015-1792",
+        "CVE-2015-3197",
+        "CVE-2015-5621",
+        "CVE-2016-0701",
+        "CVE-2016-0702",
+        "CVE-2016-0703",
+        "CVE-2016-0704",
+        "CVE-2016-0705",
+        "CVE-2016-0777",
+        "CVE-2016-0797",
+        "CVE-2016-0798",
+        "CVE-2016-0799",
+        "CVE-2016-0800",
+        "CVE-2016-2105",
+        "CVE-2016-2842",
+        "CVE-2016-4476",
+        "CVE-2016-6304",
+        "CVE-2016-6306",
+        "CVE-2016-9840",
+        "CVE-2016-9841",
+        "CVE-2016-9842",
+        "CVE-2016-9843",
+        "CVE-2017-15906",
+        "CVE-2017-3735",
+        "CVE-2018-1000116",
+        "CVE-2018-18065",
+        "CVE-2018-18066",
+        "CVE-2018-21027",
+        "CVE-2018-21028",
+        "CVE-2018-25032",
+        "CVE-2018-5732",
+        "CVE-2019-17502",
+        "CVE-2019-20892",
+        "CVE-2020-15861",
+        "CVE-2020-15862",
+        "CVE-2020-1971",
+        "CVE-2021-23840",
+        "CVE-2021-23841",
+        "CVE-2021-25217",
+        "CVE-2021-3449",
+        "CVE-2021-3450",
+        "CVE-2021-3712",
+        "CVE-2021-4160",
+        "CVE-2021-41617",
+        "CVE-2022-0778",
+        "CVE-2022-2928",
+        "CVE-2022-2929",
+        "CVE-2022-37434"
+      ],
+      "cvssBaseScores": [
+        "3.4",
+        "7.5",
+        "5.9",
+        "5.1",
+        "9.8",
+        "6.5",
+        "8.8",
+        "5.3",
+        "7.8",
+        "7.4",
+        "7.0"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-454166-BT",
+      "title": "TitleMultiple Cross Site Scripting vulnerabilities in Bosch VIDEOJET multi 4000",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-454166-bt.html",
+      "publicationDate": "PublicationDate2022-10-19",
+      "lastUpdate": "Last Update2023-01-18",
+      "pageTitle": "Multiple Cross Site Scripting vulnerabilities in Bosch VIDEOJET multi 4000",
+      "cveIds": [
+        "CVE-2022-40183",
+        "CVE-2022-40184"
+      ],
+      "cvssBaseScores": [
+        "5.8",
+        "5.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-609377-BT",
+      "title": "TitleMultiple Vulnerabilities in NetApp DSA E2800 series",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-609377-bt.html",
+      "publicationDate": "PublicationDate2022-10-19",
+      "lastUpdate": "Last Update2022-12-07",
+      "pageTitle": "Multiple Vulnerabilities in NetApp DSA E2800 series",
+      "cveIds": [
+        "CVE-2018-25032",
+        "CVE-2020-14556",
+        "CVE-2020-14562",
+        "CVE-2020-14573",
+        "CVE-2020-14577",
+        "CVE-2020-14578",
+        "CVE-2020-14579",
+        "CVE-2020-14581",
+        "CVE-2020-14583",
+        "CVE-2020-14593",
+        "CVE-2020-14621",
+        "CVE-2020-14664",
+        "CVE-2020-14779",
+        "CVE-2020-14781",
+        "CVE-2020-14782",
+        "CVE-2020-14792",
+        "CVE-2020-14796",
+        "CVE-2020-14797",
+        "CVE-2020-14798",
+        "CVE-2020-14803",
+        "CVE-2020-16166",
+        "CVE-2020-1968",
+        "CVE-2020-1971",
+        "CVE-2020-25705",
+        "CVE-2020-27223",
+        "CVE-2020-8577",
+        "CVE-2020-8580",
+        "CVE-2021-20322",
+        "CVE-2021-21284",
+        "CVE-2021-21285",
+        "CVE-2021-23839",
+        "CVE-2021-23840",
+        "CVE-2021-23841",
+        "CVE-2021-26993",
+        "CVE-2021-26995",
+        "CVE-2021-26996",
+        "CVE-2021-26997",
+        "CVE-2021-28163",
+        "CVE-2021-28164",
+        "CVE-2021-28165",
+        "CVE-2021-33574",
+        "CVE-2021-34428",
+        "CVE-2021-34429",
+        "CVE-2021-3517",
+        "CVE-2021-3522",
+        "CVE-2021-35550",
+        "CVE-2021-35556",
+        "CVE-2021-35559",
+        "CVE-2021-35560",
+        "CVE-2021-35561",
+        "CVE-2021-35564",
+        "CVE-2021-35565",
+        "CVE-2021-35567",
+        "CVE-2021-35578",
+        "CVE-2021-35586",
+        "CVE-2021-35588",
+        "CVE-2021-35603",
+        "CVE-2021-35942",
+        "CVE-2021-3711",
+        "CVE-2021-3712",
+        "CVE-2021-3772",
+        "CVE-2021-43527",
+        "CVE-2021-45485",
+        "CVE-2022-0778",
+        "CVE-2022-1678",
+        "CVE-2022-21248",
+        "CVE-2022-21271",
+        "CVE-2022-21277",
+        "CVE-2022-21282",
+        "CVE-2022-21283",
+        "CVE-2022-21291",
+        "CVE-2022-21293",
+        "CVE-2022-21294",
+        "CVE-2022-21296",
+        "CVE-2022-21299",
+        "CVE-2022-21305",
+        "CVE-2022-21340",
+        "CVE-2022-21341",
+        "CVE-2022-21349",
+        "CVE-2022-21360",
+        "CVE-2022-21365",
+        "CVE-2022-21366",
+        "CVE-2022-23236",
+        "CVE-2022-23237"
+      ],
+      "cvssBaseScores": [
+        "9.8",
+        "7.5",
+        "4.8",
+        "5.3",
+        "3.7",
+        "8.3",
+        "7.4",
+        "4.2",
+        "3.1",
+        "5.9",
+        "6.8",
+        "6.5",
+        "8.8",
+        "2.7",
+        "2.9",
+        "8.6",
+        "5.5",
+        "9.1",
+        "4.4",
+        "6.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-464066-BT",
+      "title": "TitleInformation Disclosure in VIDEOJET Decoder and Operator Client application in BVMS",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-464066-bt.html",
+      "publicationDate": "PublicationDate2022-09-21",
+      "lastUpdate": "Last Update2022-09-21",
+      "pageTitle": "Information Disclosure in VIDEOJET Decoder and Operator Client application in BVMS",
+      "cveIds": [
+        "CVE-2022-32540"
+      ],
+      "cvssBaseScores": [
+        "7.4"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-463993",
+      "title": "TitleSafeLogic Designer vulnerabilities",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-463993.html",
+      "publicationDate": "PublicationDate2022-08-11",
+      "lastUpdate": "Last Update2022-08-11",
+      "pageTitle": "SafeLogic Designer vulnerabilities",
+      "cveIds": [
+        "CVE-2022-27579",
+        "CVE-2022-27580"
+      ],
+      "cvssBaseScores": [
+        "7.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-013924-BT",
+      "title": "TitleMultiple Vulnerabilities in BF-OS",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-013924-bt.html",
+      "publicationDate": "PublicationDate2022-08-01",
+      "lastUpdate": "Last Update2022-11-03",
+      "pageTitle": "Multiple Vulnerabilities in BF-OS",
+      "cveIds": [
+        "CVE-2022-36301",
+        "CVE-2022-36302"
+      ],
+      "cvssBaseScores": [
+        "9.8",
+        "8.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-247052-BT",
+      "title": "TitleMultiple Vulnerabilities PRA-ES8P2S Ethernet-Switch",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-247052-bt.html",
+      "publicationDate": "PublicationDate2022-06-22",
+      "lastUpdate": "Last Update2023-02-08",
+      "pageTitle": "Multiple Vulnerabilities PRA-ES8P2S Ethernet-Switch",
+      "cveIds": [
+        "CVE-2007-1592",
+        "CVE-2007-2453",
+        "CVE-2008-1294",
+        "CVE-2008-1669",
+        "CVE-2008-4609",
+        "CVE-2009-4496",
+        "CVE-2010-5298",
+        "CVE-2011-1170",
+        "CVE-2011-1171",
+        "CVE-2011-1172",
+        "CVE-2012-2110",
+        "CVE-2012-2141",
+        "CVE-2012-2333",
+        "CVE-2012-2663",
+        "CVE-2012-6638",
+        "CVE-2013-4353",
+        "CVE-2013-6449",
+        "CVE-2013-6450",
+        "CVE-2014-0195",
+        "CVE-2014-0198",
+        "CVE-2014-0221",
+        "CVE-2014-2284",
+        "CVE-2014-3470",
+        "CVE-2014-3505",
+        "CVE-2014-3506",
+        "CVE-2014-3507",
+        "CVE-2014-3508",
+        "CVE-2014-3509",
+        "CVE-2014-3510",
+        "CVE-2014-3511",
+        "CVE-2014-3512",
+        "CVE-2014-3513",
+        "CVE-2014-3565",
+        "CVE-2014-3566",
+        "CVE-2014-3567",
+        "CVE-2014-3568",
+        "CVE-2014-5139",
+        "CVE-2014-8176",
+        "CVE-2015-1788",
+        "CVE-2015-1789",
+        "CVE-2015-1790",
+        "CVE-2015-1791",
+        "CVE-2015-1792",
+        "CVE-2015-3197",
+        "CVE-2015-5621",
+        "CVE-2016-0702",
+        "CVE-2016-0703",
+        "CVE-2016-0704",
+        "CVE-2016-0705",
+        "CVE-2016-0777",
+        "CVE-2016-0778",
+        "CVE-2016-0797",
+        "CVE-2016-0798",
+        "CVE-2016-0799",
+        "CVE-2016-0800",
+        "CVE-2016-2105",
+        "CVE-2016-2842",
+        "CVE-2016-6304",
+        "CVE-2016-6306",
+        "CVE-2016-9840",
+        "CVE-2016-9841",
+        "CVE-2016-9842",
+        "CVE-2016-9843",
+        "CVE-2017-15906",
+        "CVE-2017-3735",
+        "CVE-2017-9833",
+        "CVE-2018-1000116",
+        "CVE-2018-18065",
+        "CVE-2018-18066",
+        "CVE-2018-21027",
+        "CVE-2018-21028",
+        "CVE-2018-5732",
+        "CVE-2019-17502",
+        "CVE-2019-20892",
+        "CVE-2020-15861",
+        "CVE-2020-15862",
+        "CVE-2022-32534",
+        "CVE-2022-32535",
+        "CVE-2022-32536"
+      ],
+      "cvssBaseScores": [
+        "3.4",
+        "7.5",
+        "5.9",
+        "5.1",
+        "9.8",
+        "6.5",
+        "8.1",
+        "8.8",
+        "5.3",
+        "7.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-577411",
+      "title": "TitleVulnerabilities in the communication protocol of the PLC runtime",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-577411.html",
+      "publicationDate": "PublicationDate2022-05-02",
+      "lastUpdate": "Last Update2022-10-11",
+      "pageTitle": "Vulnerabilities in the communication protocol of the PLC runtime",
+      "cveIds": [
+        "CVE-2022-22513",
+        "CVE-2022-22514",
+        "CVE-2022-22515",
+        "CVE-2022-22517",
+        "CVE-2022-22519"
+      ],
+      "cvssBaseScores": [
+        "6.5",
+        "7.1",
+        "8.1",
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-982696",
+      "title": "TitleVulnerability in routers FL MGUARD and TC MGUARD",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-982696.html",
+      "publicationDate": "PublicationDate2022-04-27",
+      "lastUpdate": "Last Update2022-04-27",
+      "pageTitle": "Vulnerability in routers FL MGUARD and TC MGUARD",
+      "cveIds": [
+        "CVE-2022-0778"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-309239-BT",
+      "title": "TitleImproper Control of Generation of Code in Bosch MATRIX",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-309239-bt.html",
+      "publicationDate": "PublicationDate2022-04-27",
+      "lastUpdate": "Last Update2022-04-27",
+      "pageTitle": "Improper Control of Generation of Code in Bosch MATRIX",
+      "cveIds": [
+        "CVE-2022-22965"
+      ],
+      "cvssBaseScores": [
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-029150",
+      "title": "TitleMultiple ctrlX CORE vulnerabilities",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-029150.html",
+      "publicationDate": "PublicationDate2022-04-20",
+      "lastUpdate": "Last Update2022-04-20",
+      "pageTitle": "Multiple ctrlX CORE vulnerabilities",
+      "cveIds": [
+        "CVE-2016-10228",
+        "CVE-2019-25013",
+        "CVE-2020-27618",
+        "CVE-2020-29562",
+        "CVE-2020-6096",
+        "CVE-2021-27645",
+        "CVE-2021-3326",
+        "CVE-2021-35942",
+        "CVE-2021-3998",
+        "CVE-2021-3999",
+        "CVE-2021-45960",
+        "CVE-2021-46143",
+        "CVE-2022-0778",
+        "CVE-2022-22822",
+        "CVE-2022-22823",
+        "CVE-2022-22824",
+        "CVE-2022-22825",
+        "CVE-2022-22826",
+        "CVE-2022-22827",
+        "CVE-2022-23218",
+        "CVE-2022-23219",
+        "CVE-2022-23852",
+        "CVE-2022-23990",
+        "CVE-2022-25235",
+        "CVE-2022-25236"
+      ],
+      "cvssBaseScores": [
+        "5.9",
+        "5.5",
+        "4.8",
+        "8.1",
+        "2.5",
+        "7.5",
+        "9.1",
+        "8.8",
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-446276-BT",
+      "title": "TitleBuffer Overflow Vulnerability in Recovery Image",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-446276-bt.html",
+      "publicationDate": "PublicationDate2022-03-30",
+      "lastUpdate": "Last Update2022-09-07",
+      "pageTitle": "Buffer Overflow Vulnerability in Recovery Image",
+      "cveIds": [
+        "CVE-2021-23850",
+        "CVE-2021-23851"
+      ],
+      "cvssBaseScores": [
+        "6.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-479793-BT",
+      "title": "TitleBosch Fire Monitoring System (FSM) affected by log4net Vulnerability",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-479793-bt.html",
+      "publicationDate": "PublicationDate2022-03-23",
+      "lastUpdate": "Last Update2024-07-03",
+      "pageTitle": "Bosch Fire Monitoring System (FSM) affected by log4net Vulnerability",
+      "cveIds": [
+        "CVE-2018-1285"
+      ],
+      "cvssBaseScores": [
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-506619-BT",
+      "title": "TitleImproper Restriction of XML External Entity Reference in BVMS",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-506619-bt.html",
+      "publicationDate": "PublicationDate2022-03-16",
+      "lastUpdate": "Last Update2022-03-16",
+      "pageTitle": "Improper Restriction of XML External Entity Reference in BVMS",
+      "cveIds": [
+        "CVE-2018-1285"
+      ],
+      "cvssBaseScores": [
+        "9.8",
+        "5.7"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-844050-BT",
+      "title": "TitleInjection of arbitrary HTML code in Bosch Video Security Android App",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-844050-bt.html",
+      "publicationDate": "PublicationDate2022-01-26",
+      "lastUpdate": "Last Update2022-09-07",
+      "pageTitle": "Injection of arbitrary HTML code in Bosch Video Security Android App",
+      "cveIds": [
+        "CVE-2021-23863"
+      ],
+      "cvssBaseScores": [
+        "6.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-940448-BT",
+      "title": "TitleMultiple vulnerabilities in Bosch AMC2 (Access Modular Controller)",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-940448-bt.html",
+      "publicationDate": "PublicationDate2022-01-19",
+      "lastUpdate": "Last Update2022-01-28",
+      "pageTitle": "Multiple vulnerabilities in Bosch AMC2 (Access Modular Controller)",
+      "cveIds": [
+        "CVE-2021-23842",
+        "CVE-2021-23843"
+      ],
+      "cvssBaseScores": [
+        "5.7",
+        "8.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-993110-BT",
+      "title": "TitleLog4j Vulnerabilities - Impact on PRAESENSA Advanced Public Address Server (PRA-APAS)",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-993110-bt.html",
+      "publicationDate": "PublicationDate2021-12-22",
+      "lastUpdate": "Last Update2021-12-22",
+      "pageTitle": "Log4j Vulnerabilities - Impact on PRAESENSA Advanced Public Address Server (PRA-APAS)",
+      "cveIds": [
+        "CVE-2021-44228",
+        "CVE-2021-45046",
+        "CVE-2021-45056",
+        "CVE-2021-45105"
+      ],
+      "cvssBaseScores": [
+        "10.0",
+        "9.0",
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-572602",
+      "title": "TitleApache Log4j Vulnerabilities - Impact on Bosch Rexroth Products",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-572602.html",
+      "publicationDate": "PublicationDate2021-12-21",
+      "lastUpdate": "Last Update2022-01-10",
+      "pageTitle": "Apache Log4j Vulnerabilities - Impact on Bosch Rexroth Products",
+      "cveIds": [
+        "CVE-2021-44228",
+        "CVE-2021-44832",
+        "CVE-2021-45046",
+        "CVE-2021-45105"
+      ],
+      "cvssBaseScores": [
+        "10.0",
+        "6.6",
+        "9.0",
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-043434-BT",
+      "title": "TitleMultiple Vulnerabilities in Bosch BT software products",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-043434-bt.html",
+      "publicationDate": "PublicationDate2021-12-08",
+      "lastUpdate": "Last Update2021-12-08",
+      "pageTitle": "Multiple Vulnerabilities in Bosch BT software products",
+      "cveIds": [
+        "CVE-2021-23859",
+        "CVE-2021-23860",
+        "CVE-2021-23861",
+        "CVE-2021-23862"
+      ],
+      "cvssBaseScores": [
+        "9.1",
+        "5.0",
+        "6.5",
+        "7.2"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-741752",
+      "title": "TitleMultiple vulnerabilities in Rexroth IndraMotion and IndraLogic series",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-741752.html",
+      "publicationDate": "PublicationDate2021-10-04",
+      "lastUpdate": "Last Update2022-08-25",
+      "pageTitle": "Multiple vulnerabilities in Rexroth IndraMotion and IndraLogic series",
+      "cveIds": [
+        "CVE-2021-23855",
+        "CVE-2021-23856",
+        "CVE-2021-23857",
+        "CVE-2021-23858"
+      ],
+      "cvssBaseScores": [
+        "8.6",
+        "10.0"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-033305-BT",
+      "title": "TitleCross Site Request Forgery (CSRF) vulnerability in Bosch IP cameras",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-033305-bt.html",
+      "publicationDate": "PublicationDate2021-08-04",
+      "lastUpdate": "Last Update2021-10-07",
+      "pageTitle": "Cross Site Request Forgery (CSRF) vulnerability in Bosch IP cameras",
+      "cveIds": [
+        "CVE-2021-23849"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-670099",
+      "title": "TitleVulnerabilities in CODESYS V2 runtime systems",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-670099.html",
+      "publicationDate": "PublicationDate2021-07-20",
+      "lastUpdate": "Last Update2021-07-20",
+      "pageTitle": "Vulnerabilities in CODESYS V2 runtime systems",
+      "cveIds": [
+        "CVE-2021-30186",
+        "CVE-2021-30188",
+        "CVE-2021-30189",
+        "CVE-2021-30190",
+        "CVE-2021-30191",
+        "CVE-2021-30192",
+        "CVE-2021-30193",
+        "CVE-2021-30194",
+        "CVE-2021-30195"
+      ],
+      "cvssBaseScores": [
+        "7.5",
+        "9.8",
+        "9.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-475180",
+      "title": "TitleVulnerabilities in CODESYS V2 runtime systems",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-475180.html",
+      "publicationDate": "PublicationDate2021-07-09",
+      "lastUpdate": "Last Update2021-07-09",
+      "pageTitle": "Vulnerabilities in CODESYS V2 runtime systems",
+      "cveIds": [
+        "CVE-2021-30186",
+        "CVE-2021-30188",
+        "CVE-2021-30195"
+      ],
+      "cvssBaseScores": [
+        "7.5",
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-478243-BT",
+      "title": "TitleMultiple vulnerabilities in Bosch IP cameras",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-478243-bt.html",
+      "publicationDate": "PublicationDate2021-06-09",
+      "lastUpdate": "Last Update2021-06-09",
+      "pageTitle": "Multiple vulnerabilities in Bosch IP cameras",
+      "cveIds": [
+        "CVE-2021-23847",
+        "CVE-2021-23848",
+        "CVE-2021-23852",
+        "CVE-2021-23853",
+        "CVE-2021-23854"
+      ],
+      "cvssBaseScores": [
+        "9.8",
+        "8.3",
+        "4.9"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-196933-BT",
+      "title": "TitleSeveral Vulnerabilities in Bosch B426, B426-CN/B429-CN, and B426-M",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-196933-bt.html",
+      "publicationDate": "PublicationDate2021-05-28",
+      "lastUpdate": "Last Update2023-02-03",
+      "pageTitle": "Several Vulnerabilities in Bosch B426, B426-CN/B429-CN, and B426-M",
+      "cveIds": [
+        "CVE-2021-23845",
+        "CVE-2021-23846"
+      ],
+      "cvssBaseScores": [
+        "8.0",
+        "8.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-350374",
+      "title": "TitleVulnerability in the routing protocol of the PLC runtime",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-350374.html",
+      "publicationDate": "PublicationDate2021-05-19",
+      "lastUpdate": "Last Update2021-05-19",
+      "pageTitle": "Vulnerability in the routing protocol of the PLC runtime",
+      "cveIds": [
+        "CVE-2021-29242"
+      ],
+      "cvssBaseScores": [
+        "7.3"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-017743",
+      "title": "TitlectrlX CORE - IDE App affected by OpenSSL and Python Vulnerabilities",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-017743.html",
+      "publicationDate": "PublicationDate2021-04-30",
+      "lastUpdate": "Last Update2021-04-30",
+      "pageTitle": "ctrlX CORE - IDE App affected by OpenSSL and Python Vulnerabilities",
+      "cveIds": [
+        "CVE-2020-26116",
+        "CVE-2020-27619",
+        "CVE-2021-23336",
+        "CVE-2021-2336",
+        "CVE-2021-23840",
+        "CVE-2021-23841",
+        "CVE-2021-27619",
+        "CVE-2021-3177",
+        "CVE-2021-3449"
+      ],
+      "cvssBaseScores": [
+        "7.2",
+        "9.8",
+        "5.9",
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-428397",
+      "title": "TitleFTP Backdoor for Rexroth Fieldbus Couplers S20 and Inline",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-428397.html",
+      "publicationDate": "PublicationDate2021-04-30",
+      "lastUpdate": "Last Update2021-04-30",
+      "pageTitle": "FTP Backdoor for Rexroth Fieldbus Couplers S20 and Inline",
+      "cveIds": [],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-918106",
+      "title": "TitlectrlX Multiple Vulnerabilities",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-918106.html",
+      "publicationDate": "PublicationDate2021-04-23",
+      "lastUpdate": "Last Update2021-04-23",
+      "pageTitle": "ctrlX Multiple Vulnerabilities",
+      "cveIds": [
+        "CVE-2020-27815",
+        "CVE-2020-27830",
+        "CVE-2020-28374",
+        "CVE-2020-28941",
+        "CVE-2020-29568",
+        "CVE-2020-29569",
+        "CVE-2020-29660",
+        "CVE-2020-29661",
+        "CVE-2021-20232",
+        "CVE-2021-24031",
+        "CVE-2021-24032",
+        "CVE-2021-27218",
+        "CVE-2021-27219",
+        "CVE-2021-27803"
+      ],
+      "cvssBaseScores": [
+        "7.4",
+        "5.5",
+        "8.1",
+        "6.5",
+        "8.8",
+        "4.4",
+        "7.8",
+        "9.1",
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-282922",
+      "title": "TitleDenial of Service in Rexroth ActiveMover using EtherNet/IP protocol",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-282922.html",
+      "publicationDate": "PublicationDate2021-03-31",
+      "lastUpdate": "Last Update2021-03-31",
+      "pageTitle": "Denial of Service in Rexroth ActiveMover using EtherNet/IP protocol",
+      "cveIds": [
+        "CVE-2021-20987"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-637429",
+      "title": "TitleDenial of Service in Rexroth ActiveMover using Profinet protocol",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-637429.html",
+      "publicationDate": "PublicationDate2021-03-31",
+      "lastUpdate": "Last Update2022-01-26",
+      "pageTitle": "Denial of Service in Rexroth ActiveMover using Profinet protocol",
+      "cveIds": [
+        "CVE-2021-20986"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-835563-BT",
+      "title": "TitleUncontrolled Search Path Element in Multiple Bosch Products",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-835563-bt.html",
+      "publicationDate": "PublicationDate2021-03-24",
+      "lastUpdate": "Last Update2021-03-30",
+      "pageTitle": "Uncontrolled Search Path Element in Multiple Bosch Products",
+      "cveIds": [
+        "CVE-2020-6771",
+        "CVE-2020-6785",
+        "CVE-2020-6786",
+        "CVE-2020-6787",
+        "CVE-2020-6788",
+        "CVE-2020-6789",
+        "CVE-2020-6790"
+      ],
+      "cvssBaseScores": [
+        "7.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-762869-BT",
+      "title": "TitleSide Channel Key Extraction Vulnerability in Bosch IP Cameras and Encoders",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-762869-bt.html",
+      "publicationDate": "PublicationDate2021-03-03",
+      "lastUpdate": "Last Update2021-03-03",
+      "pageTitle": "Side Channel Key Extraction Vulnerability in Bosch IP Cameras and Encoders",
+      "cveIds": [
+        "CVE-2021-3011"
+      ],
+      "cvssBaseScores": [
+        "4.2"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-372917",
+      "title": "TitlePrivilege Escalation via sudo and Linux kernel in Bosch Rexroth Products",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-372917.html",
+      "publicationDate": "PublicationDate2021-02-24",
+      "lastUpdate": "Last Update2021-02-24",
+      "pageTitle": "Privilege Escalation via sudo and Linux kernel in Bosch Rexroth Products",
+      "cveIds": [
+        "CVE-2020-29661",
+        "CVE-2021-3156",
+        "CVE-2021-3347"
+      ],
+      "cvssBaseScores": [
+        "7.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-775371",
+      "title": "TitleDenial of Service in Rexroth ID 200/C-ETH using EtherNet/IP Protocol",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-775371.html",
+      "publicationDate": "PublicationDate2021-01-27",
+      "lastUpdate": "Last Update2021-01-27",
+      "pageTitle": "Denial of Service in Rexroth ID 200/C-ETH using EtherNet/IP Protocol",
+      "cveIds": [
+        "CVE-2020-25159"
+      ],
+      "cvssBaseScores": [
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-332072-BT",
+      "title": "TitleTwo Vulnerabilities in Bosch Fire Monitoring System (FSM)",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-332072-bt.html",
+      "publicationDate": "PublicationDate2021-01-20",
+      "lastUpdate": "Last Update2024-07-03",
+      "pageTitle": "Two Vulnerabilities in Bosch Fire Monitoring System (FSM)",
+      "cveIds": [
+        "CVE-2020-6779",
+        "CVE-2020-6780"
+      ],
+      "cvssBaseScores": [
+        "10.0",
+        "4.4"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-274557",
+      "title": "TitlectrlX Products affected by OpenSSL Vulnerability CVE-2020-1971",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-274557.html",
+      "publicationDate": "PublicationDate2020-12-18",
+      "lastUpdate": "Last Update2021-01-21",
+      "pageTitle": "ctrlX Products affected by OpenSSL Vulnerability CVE-2020-1971",
+      "cveIds": [
+        "CVE-2020-1971"
+      ],
+      "cvssBaseScores": [
+        "5.9"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-152060",
+      "title": "TitleDenial of Service in PLC Runtime affecting Rexroth IndraMotion Products",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-152060.html",
+      "publicationDate": "PublicationDate2020-12-16",
+      "lastUpdate": "Last Update2020-12-16",
+      "pageTitle": "Denial of Service in PLC Runtime affecting Rexroth IndraMotion Products",
+      "cveIds": [
+        "CVE-2019-5105",
+        "CVE-2020-7052"
+      ],
+      "cvssBaseScores": [
+        "7.5",
+        "7.1"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-387388",
+      "title": "TitleMultiple Vulnerabilities in 3S CODESYS Runtime in Rexroth PRC7000",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-387388.html",
+      "publicationDate": "PublicationDate2020-12-16",
+      "lastUpdate": "Last Update2020-12-16",
+      "pageTitle": "Multiple Vulnerabilities in 3S CODESYS Runtime in Rexroth PRC7000",
+      "cveIds": [
+        "CVE-2019-18858",
+        "CVE-2019-5105",
+        "CVE-2019-9010",
+        "CVE-2019-9012",
+        "CVE-2019-9013",
+        "CVE-2020-10245"
+      ],
+      "cvssBaseScores": [
+        "10.0",
+        "7.5",
+        "9.0",
+        "8.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-856281",
+      "title": "TitleRemote Desktop Services Remote Code Execution Vulnerability in Rexroth Industrial PCs",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-856281.html",
+      "publicationDate": "PublicationDate2020-10-13",
+      "lastUpdate": "Last Update2020-10-13",
+      "pageTitle": "Remote Desktop Services Remote Code Execution Vulnerability in Rexroth Industrial PCs",
+      "cveIds": [
+        "CVE-2019-0708"
+      ],
+      "cvssBaseScores": [
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-538331-BT",
+      "title": "TitleVulnerabilities in Bosch PRAESIDEO and PRAESENSA",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-538331-bt.html",
+      "publicationDate": "PublicationDate2020-09-30",
+      "lastUpdate": "Last Update2020-09-30",
+      "pageTitle": "Vulnerabilities in Bosch PRAESIDEO and PRAESENSA",
+      "cveIds": [
+        "CVE-2020-15688",
+        "CVE-2020-6776",
+        "CVE-2020-6777"
+      ],
+      "cvssBaseScores": [
+        "8.8",
+        "4.8",
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-231483",
+      "title": "TitleWIBU Systems CodeMeter Runtime Vulnerabilities in Rexroth Products",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-231483.html",
+      "publicationDate": "PublicationDate2020-09-25",
+      "lastUpdate": "Last Update2020-09-25",
+      "pageTitle": "WIBU Systems CodeMeter Runtime Vulnerabilities in Rexroth Products",
+      "cveIds": [
+        "CVE-2020-14509",
+        "CVE-2020-14513",
+        "CVE-2020-14515",
+        "CVE-2020-14517",
+        "CVE-2020-14519",
+        "CVE-2020-16233"
+      ],
+      "cvssBaseScores": [
+        "7.5",
+        "8.1",
+        "10.0",
+        "9.4",
+        "7.4"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-347336",
+      "title": "TitleImproper Certificate Validation in Bosch Smart Home System App for iOS",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-347336.html",
+      "publicationDate": "PublicationDate2020-08-25",
+      "lastUpdate": "Last Update2020-08-25",
+      "pageTitle": "Improper Certificate Validation in Bosch Smart Home System App for iOS",
+      "cveIds": [
+        "CVE-2020-6781"
+      ],
+      "cvssBaseScores": [
+        "6.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-363824-BT",
+      "title": "TitleMultiple Vulnerabilities in Bosch Recording Station (BRS)",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-363824-bt.html",
+      "publicationDate": "PublicationDate2020-05-27",
+      "lastUpdate": "Last Update2020-05-27",
+      "pageTitle": "Multiple Vulnerabilities in Bosch Recording Station (BRS)",
+      "cveIds": [
+        "CVE-2017-0143",
+        "CVE-2017-0144",
+        "CVE-2017-0145",
+        "CVE-2017-0146",
+        "CVE-2017-0148",
+        "CVE-2019-0708",
+        "CVE-2020-6774"
+      ],
+      "cvssBaseScores": [
+        "8.1",
+        "9.8",
+        "9.3",
+        "6.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-645125",
+      "title": "TitleDenial of Service in Rexroth Fieldbus Coupler S20-PN-BK+/S20-ETH-BK",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-645125.html",
+      "publicationDate": "PublicationDate2020-03-16",
+      "lastUpdate": "Last Update2020-03-16",
+      "pageTitle": "Denial of Service in Rexroth Fieldbus Coupler S20-PN-BK+/S20-ETH-BK",
+      "cveIds": [
+        "CVE-2018-16994"
+      ],
+      "cvssBaseScores": [
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-885551-BT",
+      "title": "TitleDeserialization of Untrusted Data in Bosch BVMS Mobile Video Service",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-885551-bt.html",
+      "publicationDate": "PublicationDate2020-01-29",
+      "lastUpdate": "Last Update2020-01-29",
+      "pageTitle": "Deserialization of Untrusted Data in Bosch BVMS Mobile Video Service",
+      "cveIds": [
+        "CVE-2020-6770"
+      ],
+      "cvssBaseScores": [
+        "10.0"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-260625-BT",
+      "title": "TitleMissing Authentication for Critical Function in Bosch Video Streaming Gateway",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-260625-bt.html",
+      "publicationDate": "PublicationDate2020-01-29",
+      "lastUpdate": "Last Update2020-01-29",
+      "pageTitle": "Missing Authentication for Critical Function in Bosch Video Streaming Gateway",
+      "cveIds": [
+        "CVE-2020-6769"
+      ],
+      "cvssBaseScores": [
+        "10.0"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-815013-BT",
+      "title": "TitlePath Traversal in Bosch Video Management System NoTouch deployment",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-815013-bt.html",
+      "publicationDate": "PublicationDate2020-01-29",
+      "lastUpdate": "Last Update2020-02-11",
+      "pageTitle": "Path Traversal in Bosch Video Management System NoTouch deployment",
+      "cveIds": [
+        "CVE-2020-6768"
+      ],
+      "cvssBaseScores": [
+        "8.6"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-381489-BT",
+      "title": "TitlePath Traversal in Bosch Video Management System",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-381489-bt.html",
+      "publicationDate": "PublicationDate2020-01-29",
+      "lastUpdate": "Last Update2020-02-11",
+      "pageTitle": "Path Traversal in Bosch Video Management System",
+      "cveIds": [
+        "CVE-2020-6767"
+      ],
+      "cvssBaseScores": [
+        "7.7"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-844044-BT",
+      "title": "TitleImproper Access Control in Access Professional Edition 3.7 downwards",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-844044.html",
+      "publicationDate": "PublicationDate2019-09-11",
+      "lastUpdate": "Last Update2019-09-11",
+      "pageTitle": "Improper Access Control in Access Professional Edition 3.7 downwards (CVE-2019-11899)",
+      "cveIds": [
+        "CVE-2019-11899"
+      ],
+      "cvssBaseScores": [
+        "8.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-710832-BT",
+      "title": "TitleHard-coded Credentials in Access Professional Edition 3.7 downwards",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-710832.html",
+      "publicationDate": "PublicationDate2019-09-11",
+      "lastUpdate": "Last Update2019-09-11",
+      "pageTitle": "Hard-coded Credentials in Access Professional Edition 3.7 downwards (CVE-2019-11898)",
+      "cveIds": [
+        "CVE-2019-11898"
+      ],
+      "cvssBaseScores": [
+        "9.9"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-553243-BT",
+      "title": "TitleVulnerability for Windows Remote Desktop Services (RDP) Remote Code Execution",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-553243.html",
+      "publicationDate": "PublicationDate2019-09-03",
+      "lastUpdate": "Last Update2019-09-03",
+      "pageTitle": "Vulnerability for Windows Remote Desktop Services (RDP) Remote Code Execution",
+      "cveIds": [
+        "CVE-2019-1181",
+        "CVE-2019-1182",
+        "CVE-2019-1222",
+        "CVE-2019-1226"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-562575",
+      "title": "TitleMultiple Vulnerabilities in ProSyst mBS SDK and Bosch IoT Gateway Software",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-562575.html",
+      "publicationDate": "PublicationDate2019-08-19",
+      "lastUpdate": "Last Update2020-03-16",
+      "pageTitle": "Multiple Vulnerabilities in ProSyst mBS SDK and Bosch IoT Gateway Software",
+      "cveIds": [
+        "CVE-2019-11601",
+        "CVE-2019-11602",
+        "CVE-2019-11603",
+        "CVE-2019-11897"
+      ],
+      "cvssBaseScores": [
+        "9.1",
+        "8.6",
+        "5.3",
+        "7.5"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-761722",
+      "title": "TitleVxWorks security updates in Bosch Rexroth controllers",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-761722.html",
+      "publicationDate": "PublicationDate2019-08-08",
+      "lastUpdate": "Last Update2019-08-08",
+      "pageTitle": "VxWorks security updates in Bosch Rexroth controllers",
+      "cveIds": [
+        "CVE-2019-12255",
+        "CVE-2019-12256",
+        "CVE-2019-12257",
+        "CVE-2019-12258",
+        "CVE-2019-12259",
+        "CVE-2019-12260",
+        "CVE-2019-12261",
+        "CVE-2019-12262",
+        "CVE-2019-12263",
+        "CVE-2019-12264",
+        "CVE-2019-12265"
+      ],
+      "cvssBaseScores": [
+        "9.8",
+        "8.8",
+        "8.1",
+        "7.5",
+        "6.3",
+        "7.1",
+        "5.4"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-425803-BT",
+      "title": "TitleVulnerability for Windows Remote Desktop Services (RDP) Remote Code Execution",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-425803.html",
+      "publicationDate": "PublicationDate2019-06-12",
+      "lastUpdate": "Last Update2019-06-12",
+      "pageTitle": "Vulnerability for Windows Remote Desktop Services (RDP) Remote Code Execution",
+      "cveIds": [
+        "CVE-2019-0708"
+      ],
+      "cvssBaseScores": [
+        "9.8"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-662084",
+      "title": "TitleMultiple Vulnerabilities in Bosch Smart Home Controller",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-662084.html",
+      "publicationDate": "PublicationDate2019-05-29",
+      "lastUpdate": "Last Update2019-05-29",
+      "pageTitle": "Multiple Vulnerabilities in Bosch Smart Home Controller",
+      "cveIds": [
+        "CVE-2019-11601",
+        "CVE-2019-11602",
+        "CVE-2019-11603",
+        "CVE-2019-11891",
+        "CVE-2019-11892",
+        "CVE-2019-11893",
+        "CVE-2019-11894",
+        "CVE-2019-11895",
+        "CVE-2019-11896",
+        "CVE-2019-11897"
+      ],
+      "cvssBaseScores": [
+        "8.0",
+        "5.5",
+        "7.5",
+        "5.3",
+        "9.1",
+        "5.7",
+        "8.6"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-SA-804652-BT",
+      "title": "TitleUnauthenticated Certificate Access in Video Recording Manager",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-sa-804652.html",
+      "publicationDate": "PublicationDate2019-05-09",
+      "lastUpdate": "Last Update2022-02-10",
+      "pageTitle": "Unauthenticated Certificate Access in Video Recording Manager",
+      "cveIds": [
+        "CVE-2019-11684"
+      ],
+      "cvssBaseScores": [
+        "9.9"
+      ],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2019-0404-BT",
+      "title": "TitleImproper Access Control in Bosch Security Systems Software for Video, PSIM and Access Control Systems",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2019-0404.html",
+      "publicationDate": "PublicationDate2019-04-03",
+      "lastUpdate": "Last Update2019-04-03",
+      "pageTitle": "Improper Access Control in Bosch Security Systems Software for Video, PSIM and Access Control Systems (CVE-2019-6958)",
+      "cveIds": [
+        "CVE-2019-6958"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2019-0403-BT",
+      "title": "TitleBuffer Overflow in Bosch Security Systems Software for Video, PSIM and Access",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2019-0403.html",
+      "publicationDate": "PublicationDate2019-04-03",
+      "lastUpdate": "Last Update2019-04-03",
+      "pageTitle": "Buffer Overflow in Bosch Security Systems Software for Video, PSIM and Access (CVE-2019-6957)",
+      "cveIds": [
+        "CVE-2019-6957"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2019-0402-BT",
+      "title": "TitlePath Traversal Vulnerability in Video Recording Manager",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2019-0402.html",
+      "publicationDate": "PublicationDate2019-04-03",
+      "lastUpdate": "Last Update2019-04-03",
+      "pageTitle": "Path Traversal Vulnerability in Video Recording Manager (CVE-2019-8952)",
+      "cveIds": [
+        "CVE-2019-8952"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2019-0401-BT",
+      "title": "TitleOpen Redirect Vulnerability in Video Recording Manager",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2019-0401.html",
+      "publicationDate": "PublicationDate2019-04-03",
+      "lastUpdate": "Last Update2019-04-03",
+      "pageTitle": "Open Redirect Vulnerability in Video Recording Manager (CVE-2019-8951)",
+      "cveIds": [
+        "CVE-2019-8951"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2019-0204",
+      "title": "TitleInsecure Permissions in Smart Camera App for Android",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2019-0204.html",
+      "publicationDate": "PublicationDate2019-02-22",
+      "lastUpdate": "Last Update2019-02-22",
+      "pageTitle": "Insecure Permissions in Smart Camera App for Android (CVE-2019-7729)",
+      "cveIds": [
+        "CVE-2019-7729"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2019-0202",
+      "title": "TitleImproper Certificate Validation in Smart Camera App for Android",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2019-0202.html",
+      "publicationDate": "PublicationDate2019-02-22",
+      "lastUpdate": "Last Update2019-02-22",
+      "pageTitle": "Improper Certificate Validation in Smart Camera App for Android Security Advisory (CVE-2019-7728)",
+      "cveIds": [
+        "CVE-2019-7728"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2019-0201",
+      "title": "TitleBosch Rexroth IndraWorks Operation (WinStudio) Security Advisory",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2019-0201.html",
+      "publicationDate": "PublicationDate2019-02-18",
+      "lastUpdate": "Last Update2019-02-18",
+      "pageTitle": "Bosch Rexroth IndraWorks Operation (WinStudio) Security Advisory",
+      "cveIds": [],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2019-0101-BT",
+      "title": "TitleDIVAR 400 & 600 series Vulnerability",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2019-0101.html",
+      "publicationDate": "PublicationDate2019-01-22",
+      "lastUpdate": "Last Update2019-01-22",
+      "pageTitle": "DIVAR 400 & 600 series Vulnerability",
+      "cveIds": [],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2018-1203",
+      "title": "TitleBosch Smart Home Camera Vulnerability",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2018-1203.html",
+      "publicationDate": "PublicationDate2018-12-18",
+      "lastUpdate": "Last Update2018-12-20",
+      "pageTitle": "Bosch Smart Home Camera Vulnerability (CVE-2018-20299)",
+      "cveIds": [
+        "CVE-2018-20299"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2018-1202-BT",
+      "title": "TitleBosch IP Camera Vulnerability",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2018-1202.html",
+      "publicationDate": "PublicationDate2018-12-12",
+      "lastUpdate": "Last Update2022-02-10",
+      "pageTitle": "Bosch IP Camera Vulnerability (CVE-2018-19036)",
+      "cveIds": [
+        "CVE-2018-19036"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2018-1201",
+      "title": "TitleBosch Access Easy Controller 2.1",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2018-1201.html",
+      "publicationDate": "PublicationDate2018-12-03",
+      "lastUpdate": "Last Update2018-12-03",
+      "pageTitle": "Bosch Access Easy Controller 2.1",
+      "cveIds": [],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2018-1101",
+      "title": "TitleBosch Rexroth IndraWorks Operation (WinStudio) Security Advisory",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2018-1101.html",
+      "publicationDate": "PublicationDate2018-11-27",
+      "lastUpdate": "Last Update2018-11-27",
+      "pageTitle": "Bosch Rexroth IndraWorks Operation (WinStudio) Security Advisory",
+      "cveIds": [],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2017-0201",
+      "title": "TitleBosch Drivelog Connector",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2017-0201.html",
+      "publicationDate": "PublicationDate2017-04-13",
+      "lastUpdate": "Last Update2017-04-13",
+      "pageTitle": "Bosch Drivelog Connector",
+      "cveIds": [],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2016-0501",
+      "title": "TitleBosch BMA222E Acoustic Resonance Interference",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2016-0501.html",
+      "publicationDate": "PublicationDate2017-03-14",
+      "lastUpdate": "Last Update2017-03-14",
+      "pageTitle": "Bosch BMA222E Acoustic Resonance Interference",
+      "cveIds": [],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    },
+    {
+      "advisoryId": "BOSCH-2016-0701",
+      "title": "TitleBosch Rexroth BLADEcontrol-WebVIS",
+      "url": "https://psirt.bosch.com/security-advisories/bosch-2016-0701.html",
+      "publicationDate": "PublicationDate2016-07-22",
+      "lastUpdate": "Last Update2017-03-14",
+      "pageTitle": "Bosch Rexroth BLADEcontrol-WebVIS",
+      "cveIds": [
+        "CVE-2016-4507",
+        "CVE-2016-4508"
+      ],
+      "cvssBaseScores": [],
+      "csafFilename": null,
+      "csaf": null
+    }
+  ]
+}
